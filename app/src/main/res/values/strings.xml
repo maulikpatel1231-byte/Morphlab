@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">MorphLab</string>
+    <string name="nav_photo">Photo</string>
+    <string name="nav_video">Video</string>
+    <string name="nav_live">Live</string>
+    <string name="nav_gallery">Gallery</string>
+
+    <string name="brand_badge">HD BLEND</string>
+    <string name="hero_title">Seamless Face Studio</string>
+    <string name="hero_subtitle">Natural lighting match, skin-tone blending, and multi-frame video swap.</string>
+    <string name="hero_cta_photo">Pick Photos</string>
+    <string name="hero_cta_live">Live Camera</string>
+
+    <string name="slot_source_label">Source Face</string>
+    <string name="slot_source_hint">Clear front portrait</string>
+    <string name="slot_target_label">Target Photo</string>
+    <string name="slot_target_hint">Scene to swap into</string>
+    <string name="slot_video_label">Target Video</string>
+    <string name="slot_video_hint">Pick MP4 or clip</string>
+
+    <string name="quick_samples_title">Try Studio Samples</string>
+    <string name="sample_source">Neutral Headshot</string>
+    <string name="sample_editorial">Studio Blazer</string>
+    <string name="sample_neon">Neon Night</string>
+
+    <string name="action_analyze">Analyze Match</string>
+    <string name="action_swap_hd">Swap Face (HD)</string>
+    <string name="action_swap_frame">Swap Frame</string>
+    <string name="action_batch_swap">Swap Keyframes</string>
+    <string name="action_save">Save</string>
+    <string name="action_share">Share</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_delete">Delete</string>
+
+    <string name="mode_natural">Natural</string>
+    <string name="mode_balanced">Balanced</string>
+    <string name="mode_strong">Strong ID</string>
+
+    <string name="blend_studio_title">Real-Time Blending</string>
+    <string name="blend_opacity">Blend</string>
+    <string name="blend_warmth">Warmth</string>
+    <string name="blend_exposure">Light</string>
+    <string name="blend_contrast">Contrast</string>
+    <string name="blend_saturation">Color</string>
+
+    <string name="preset_original">Natural</string>
+    <string name="preset_cinema">Cinema</string>
+    <string name="preset_warm">Golden</string>
+    <string name="preset_crisp">Crisp</string>
+    <string name="preset_mono">Mono</string>
+
+    <string name="toggle_lighting_match">Lighting Match</string>
+    <string name="toggle_expression_lock">Expression Lock</string>
+    <string name="toggle_ai_watermark">AI Label on Export</string>
+
+    <string name="consent_title">Responsible Editing</string>
+    <string name="consent_message">Only swap faces using photos and videos you own or have explicit permission to edit. Swapped exports can include a subtle AI badge.</string>
+    <string name="consent_accept">Got it</string>
+
+    <string name="live_permission_title">Camera Access Needed</string>
+    <string name="live_permission_desc">Allow camera access to align your face in real time and capture portraits directly into the swap studio.</string>
+    <string name="live_permission_cta">Enable Camera</string>
+
+    <string name="gallery_empty_title">No creations yet</string>
+    <string name="gallery_empty_desc">Swap a portrait or video keyframe to save and fine-tune it here.</string>
+    <string name="gallery_filter_all">All</string>
+    <string name="gallery_filter_photos">Photos</string>
+    <string name="gallery_filter_videos">Video</string>
+
+    <string name="status_analyzing">Checking pose &amp; lighting…</string>
+    <string name="status_swapping">Synthesizing realistic blend (20–60s)…</string>
+    <string name="status_saved_gallery">Saved to Pictures/MorphLab</string>
+</resources>

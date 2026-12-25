@@ -1,0 +1,6 @@
+{
+  "name": "MorphLab",
+  "description": "AI face swap studio for photos and videos with natural lighting, skin-tone blending, and live camera preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
